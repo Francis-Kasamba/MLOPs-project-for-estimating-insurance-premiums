@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+joblib
+pytest
+ipykernel
+streamlit
+plotly
+nbformat
